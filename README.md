@@ -163,7 +163,7 @@ agentic-pitch-generator/                                  # Repository root dire
 
 ## Screenshots
 
-This section showcases **Agentic Pitch Generator** in action, including Cloud Shell setup, Cloud Run A2A deployment, Pitch Generator & Visual Director execution, generated key visuals, and BigQuery `AI.SCORE evaluation.
+This section showcases **Agentic Pitch Generator** in action, including Cloud Shell setup, Cloud Run A2A deployment, Pitch Generator & Visual Director execution, generated key visuals, and BigQuery `AI.SCORE` evaluation.
 
 
 
@@ -240,7 +240,16 @@ The following ideas could be considered for future versions of **Agentic Pitch G
 
 ## Resources
 
-
+[![Google ADK](https://img.shields.io/badge/Google%20ADK-Documentation-4285F4?logo=google)](https://adk.dev/)
+[![A2A Protocol](https://img.shields.io/badge/A2A%20Protocol-Documentation-4285F4?logo=google)](https://a2a-protocol.org/)
+[![Cloud Run](https://img.shields.io/badge/Cloud%20Run-Documentation-4285F4?logo=googlecloud)](https://cloud.google.com/run/docs)
+[![BigQuery AI](https://img.shields.io/badge/BigQuery%20AI-Documentation-4285F4?logo=googlecloud)](https://cloud.google.com/bigquery/docs/generative-ai-overview)
+[![Gemini](https://img.shields.io/badge/Gemini-Documentation-8E75B2?logo=google)](https://ai.google.dev/gemini-api/docs)
+[![Cloud Storage](https://img.shields.io/badge/Cloud%20Storage-Documentation-4285F4?logo=googlecloud)](https://cloud.google.com/storage/docs)
+[![Python](https://img.shields.io/badge/Python-Documentation-3776AB?logo=python)](https://docs.python.org/3/)
+[![uv](https://img.shields.io/badge/uv-Documentation-DE5FE9?logo=astral&logoColor=white)](https://docs.astral.sh/uv/)
+[![Git](https://img.shields.io/badge/Git-Documentation-F05032?logo=git&logoColor=white)](https://git-scm.com/doc)
+[![GitHub](https://img.shields.io/badge/GitHub-Documentation-181717?logo=github)](https://docs.github.com/)
 
 ---
 
