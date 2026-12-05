@@ -1,0 +1,285 @@
+# 🤖 Agentic Pitch Generator 🚀
+
+
+
+> 🎥 Watch **Agentic Pitch Generator** in action! 🚀
+
+> [!CAUTION]
+> The Google Cloud Run deployment, Cloud Storage buckets, and BigQuery datasets are temporary and no longer active once the lab expires. The multi-agent system was deployed and tested successfully on Google Cloud Run.
+
+---
+
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Architecture Diagram](#architecture-diagram)
+- [Project Structure](#project-structure)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Application Workflow](#application-workflow)
+- [Screenshots](#screenshots)
+- [Generative AI Capabilities & Integration](#generative-ai-capabilities--integration)
+- [AI-Assisted Development](#ai-assisted-development)
+- [Google Skills Challenge Lab Reference](#google-skills-challenge-lab-reference)
+- [Future Enhancements](#future-enhancements)
+- [Resources](#resources)
+- [Disclaimer](#disclaimer)
+- [Contributing](#contributing)
+- [License](#license)
+- [Author](#author)
+
+---
+
+## Introduction
+
+**Agentic Pitch Generator** is a multimodal multi-agent AI system developed as part of hands-on Google Cloud and generative AI learning experiences. It connects a deterministic **Pitch Generator** ADK graph workflow (`pitch-generator`) with a remote **Visual Director** agent (`visual-director`) deployed privately on **Google Cloud Run** over the **Agent2Agent (A2A)** protocol, powered by **Google Agent Development Kit (ADK)**, **Agent Skills**, **Gemini models**, **Cloud Storage**, and **BigQuery AI** (`ObjectRef` and `AI.SCORE`).
+
+The project explores how to orchestrate autonomous micro-agents that transform a raw topic brief into an approved pitch narrative, dynamically load packaged brand rules via a reusable `brand-guidelines` agent skill, render high-impact key visual artifacts with Gemini image models, and evaluate visual brand compliance directly inside BigQuery using `AI.SCORE`.
+
+The repository organizes the multi-agent workspace (`bwg-multi-agent-pitch-generator`), Terraform deployment configurations, FastAPI/A2A application entrypoints, `uv`/`pyproject.toml` dependency manifests, and documentation into a clean, reproducible layout ready for local testing and Cloud Run deployment.
+
+The project demonstrates practical concepts in ADK graph workflow orchestration, Agent2Agent (A2A) service-to-service communication with ID-token authentication, progressive skill loading (`skills/brand-guidelines`), multimodal artifact generation, Python dependency management with `uv`, and BigQuery multimodal object tables (`ObjectRef` + `AI.SCORE`).
+
+This repository documents my implementation and learning with Google Cloud Generative AI, ADK, A2A protocol, Cloud Run, Cloud Storage, and BigQuery AI workflows, including project structure, supporting modules, and learning resources.
+
+---
+
+## Architecture Diagram
+
+The following diagram illustrates the architecture of **Agentic Pitch Generator**, connecting the user and Pitch Generator workflow in Cloud Shell with the private Visual Director A2A service on Cloud Run, Gemini models, Cloud Storage, and BigQuery AI brand-fit scoring:
+
+<img width="966" height="559" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/a851c146-d9a8-4e35-a04d-b199d68c8f75" />
+
+> [!NOTE]
+> This diagram reflects the end-to-end multimodal multi-agent flow across Cloud Shell, private Cloud Run A2A execution, Agent Skills, Gemini image rendering, Cloud Storage artifacts, and BigQuery `AI.SCORE` evaluation.
+
+### Architecture Overview
+
+1. **You (Idea + Approval) & Pitch Generator (`Cloud Shell`)**
+   - Takes a raw topic brief, orchestrates a deterministic ADK graph workflow (`pitch_generator/agent.py`) to draft and refine the pitch upon user approval, and saves generated key visuals (`key_visual.png`) as artifacts to Cloud Storage.
+
+2. **Visual Director (`Cloud Run`, `private`) & A2A Protocol**
+   - Exposes `visual_director` as an authenticated, private Agent2Agent (A2A) service on Google Cloud Run (`fast_api_app.py`), invoked remotely by `pitch-generator` (`call_agent.py`) using a Google Cloud ID token.
+
+3. **Packaged Agent Skill (`brand-guidelines`) & Gemini Models**
+   - Dynamically loads brand typography, palette, and composition rules from `visual_director/skills/brand-guidelines` only when needed, then calls Gemini image generation models to render compliant social/pitch key visuals.
+
+4. **Cloud Storage & BigQuery AI (`ObjectRef` & `AI.SCORE`)**
+   - Stores rendered key visuals in Cloud Storage and references them without data duplication in BigQuery via `ObjectRef`, scoring visual brand compliance with Gemini using BigQuery's `AI.SCORE` function.
+
+---
+
+## Project Structure
+
+The repository organizes the `bwg-multi-agent-pitch-generator` workspace, both ADK agent packages (`pitch-generator` and `visual-director`), Terraform deployment modules, and repository governance files into a clear layout.
+
+```text
+agentic-pitch-generator/                                  # Repository root directory
+├── bwg-multi-agent-pitch-generator/                      # Workspace folder for the multi-agent pitch generator
+│   ├── pitch-generator/                                  # Orchestrator ADK graph workflow service
+│   ├── visual-director/                                  # Remote A2A Visual Director service & brand-guidelines skill
+│   └── .gitignore                                        # Excludes secrets, caches and virtual envs
+│                                                         
+├── CODE_OF_CONDUCT.md                                    # Community conduct guidelines
+├── CONTRIBUTING.md                                       # Contribution workflows and guidelines
+├── LICENSE                                               # Open-source license terms (Apache-2.0)
+├── README.md                                             # Project documentation
+└── SECURITY.md                                           # Security vulnerability reporting policy
+```
+
+> [!NOTE]
+> This tree reflects the repository structure on `main`. Refer to `bwg-multi-agent-pitch-generator/pitch-generator/` and `bwg-multi-agent-pitch-generator/visual-director/` for component implementations.
+
+### Key Components
+
+- `bwg-multi-agent-pitch-generator/pitch-generator/` — Contains the orchestrator ADK graph workflow (`pitch_generator/agent.py`), FastAPI app (`fast_api_app.py`), invocation script (`call_agent.py`), sample output (`key_visual.png`), Terraform configs, and `pyproject.toml`/`uv.lock`.
+- `bwg-multi-agent-pitch-generator/visual-director/` — Contains the Visual Director ADK agent (`visual_director/agent.py`), FastAPI/A2A server (`fast_api_app.py`), packaged `skills/brand-guidelines` agent skill, `Dockerfile` for Cloud Run deployment, and `pyproject.toml`/`uv.lock`.
+- `bwg-multi-agent-pitch-generator/.gitignore` — Keeps `.env` files, credentials, virtual environments (`.venv/`), `.adk/`, and Python caches (`__pycache__/`) out of version control.
+- `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `README.md` and `SECURITY.md` — Define contribution workflows, community standards, project documentation and security-reporting guidelines.
+
+---
+
+## Features
+
+- **Deterministic Multi-Agent Graph Workflow:** Orchestrates specialized ADK micro-agents in `pitch-generator` to draft, review, and approve pitch copy from a raw topic brief.
+- **Authenticated Agent2Agent (A2A) Communication:** Exposes `visual-director` as a private Cloud Run service and invokes it remotely over A2A using Google Cloud ID tokens.
+- **Progressive Agent Skill Loading:** Packages brand standards inside `visual_director/skills/brand-guidelines` so brand instructions load on demand without bloating baseline context.
+- **Multimodal Image Generation & Artifact Persistence:** Equips `visual-director` with a Gemini image generation tool that renders key visuals and saves them as artifacts (`key_visual.png`/Cloud Storage).
+- **Zero-Copy BigQuery AI Brand-Fit Scoring:** Evaluates generated key visuals stored in Cloud Storage directly inside BigQuery using `ObjectRef` and `AI.SCORE`.
+- **Reproducible `uv` & Terraform Packaging:** Includes `pyproject.toml`, `uv.lock`, `Dockerfile`, and `deployment/terraform` definitions across both services.
+
+> [!NOTE]
+> Actual runtime behavior depends on valid Google Cloud credentials, enabled APIs (Cloud Run, Vertex AI, BigQuery, Cloud Storage), IAM permissions, and proper environment configuration.
+
+---
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| **Python & `uv`** | Core programming language and fast, lockfile-driven dependency management (`pyproject.toml`/`uv.lock`) |
+| **Google Agent Development Kit (ADK)** | Multi-agent graph orchestration, tool execution, and Agent Skills framework |
+| **Agent2Agent (A2A) Protocol** | Standardized cross-service agent discovery and authenticated remote node invocation |
+| **Google Cloud Run** | Private serverless container hosting for the `visual-director` A2A microservice |
+| **Gemini Models (Image & Multimodal)** | Pitch copy generation, key visual rendering, and multimodal brand compliance scoring |
+| **BigQuery AI (`ObjectRef` & `AI.SCORE`)** | Zero-copy multimodal evaluation of Cloud Storage visual artifacts via SQL |
+| **Google Cloud Storage (GCS)** | Storage bucket for generated key visual artifacts (`key_visual.png`) |
+| **FastAPI, Docker & Terraform** | HTTP/A2A service runtime, container builds, and infrastructure-as-code templates |
+| **Git & GitHub** | Version control and source code hosting |
+
+> [!NOTE]
+> The table describes the technologies and patterns reflected in the project implementation.
+
+---
+
+## Application Workflow
+
+**Agentic Pitch Generator** is structured around deploying the remote Visual Director A2A service, orchestrating the Pitch Generator workflow, generating key visual artifacts, and scoring brand compliance in BigQuery.
+
+### 1️⃣ Environment & Dependency Setup
+
+- Configure required environment variables (`GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION`, `GOOGLE_GENAI_USE_VERTEXAI`, and `VISUAL_DIRECTOR_URL`) in local `.env` files while keeping `.env` untracked.
+- Sync dependencies in each service directory using `uv sync` (or `pip install -e .` via `pyproject.toml`).
+
+### 2️⃣ Deploy Visual Director to Cloud Run (A2A Service)
+
+- Containerize and deploy `bwg-multi-agent-pitch-generator/visual-director` as a private Google Cloud Run service (`--no-allow-unauthenticated`).
+- Verify the A2A Agent Card endpoint and configure Cloud Run Invoker IAM permissions for authenticated service-to-service calls.
+
+### 3️⃣ Run Pitch Generator Graph Workflow & A2A Delegation
+
+- Launch `pitch-generator` (`adk web` or `python call_agent.py`) in Cloud Shell with a raw topic brief.
+- Approve the generated pitch narrative so `pitch-generator` delegates visual creation over A2A (with an ID token) to `visual-director`.
+
+### 4️⃣ Brand Skill Activation & Key Visual Artifact Generation
+
+- `visual-director` dynamically loads the `brand-guidelines` agent skill, renders a brand-aligned visual with Gemini image generation, and saves `key_visual.png` as an artifact in Cloud Storage.
+
+### 5️⃣ Brand-Fit Evaluation with BigQuery `ObjectRef` & `AI.SCORE`
+
+- Reference the Cloud Storage visual object in BigQuery using `ObjectRef` (without copying image bytes) and run `AI.SCORE` to quantitatively evaluate brand compliance.
+
+---
+
+## Screenshots
+
+This section showcases **Agentic Pitch Generator** in action, including Cloud Shell setup, Cloud Run A2A deployment, Pitch Generator & Visual Director execution, generated key visuals, and BigQuery `AI.SCORE evaluation.
+
+
+
+---
+
+## Generative AI Capabilities & Integration
+
+### Deterministic ADK Graph Workflow & Agent Skills
+
+- Orchestrates multi-step pitch ideation and user-approval gates in `pitch-generator`, while packaging reusable brand guidelines as an on-demand Agent Skill (`skills/brand-guidelines`) inside `visual-director`.
+
+### Authenticated Agent2Agent (A2A) Protocol on Cloud Run
+
+- Exposes `visual-director` as a private Cloud Run A2A node and connects it seamlessly to `pitch-generator` via ID-token authenticated remote calls.
+
+### Multimodal Image Generation & BigQuery `AI.SCORE`
+
+- Combines Gemini image rendering (`key_visual.png` saved to Cloud Storage) with zero-copy BigQuery `ObjectRef` and `AI.SCORE` SQL evaluation to score brand fit automatically.
+
+---
+
+## AI-Assisted Development
+
+AI tools can support the development and exploration of modern generative AI applications by helping explain unfamiliar code, investigate implementation issues, understand agent architectures, and improve technical documentation.
+
+During the development and learning process for `Agentic Pitch Generator`, AI assistance was used to support activities such as:
+
+- Exploring Google ADK graph workflows, Agent2Agent (A2A) service wiring, and packaged Agent Skills (`brand-guidelines`).
+- Testing Cloud Run private service invocation, key visual generation, and BigQuery `ObjectRef`/`AI.SCORE` queries.
+- Structuring repository documentation, `.gitignore` rules, and contribution guides.
+
+AI-generated suggestions and code should be reviewed critically, verified against the actual implementation, and tested before being adopted.
+
+---
+
+## Google Skills Challenge Lab Reference
+
+This project was developed alongside hands-on Google Cloud learning lab modules.
+
+### Challenge Lab
+
+**Build an Agentic Pitch generator**
+
+[Open the Google Skills lab](https://explore.qwiklabs.com/focuses/115473/materials)
+
+### Learning Context
+
+The repository serves as a personal source-code project associated with this learning experience.
+
+It provides a place to explore and document:
+- Orchestrating multiple ADK agents with a deterministic graph workflow.
+- Packaging brand guidelines as a reusable Agent Skill (`skills/brand-guidelines`) that loads only when needed.
+- Equipping an agent with a Gemini image generation tool that saves outputs as artifacts.
+- Exposing an agent as a private Cloud Run A2A service and calling it as a remote node.
+- Scoring generated key visuals for brand fit in BigQuery with `ObjectRef` and `AI.SCORE`.
+
+For official learning objectives, instructions, and environment setup requirements, refer to the lab link provided above.
+
+---
+
+## Future Enhancements
+
+The following ideas could be considered for future versions of **Agentic Pitch Generator**:
+
+- **Automated Regeneration Loop:** Automatically trigger a `visual-director` revision pass if BigQuery's `AI.SCORE` falls below a target brand-compliance threshold.
+- **Multi-Format Social Asset Packs:** Extend `visual-director` to generate aspect-ratio variants (LinkedIn banner, Instagram square, presentation slide) in a single A2A workflow.
+- **End-to-End Automated Test Suite:** Expand `tests/` in both `pitch-generator` and `visual-director` with mocked A2A contract and artifact verification tests.
+- **Full Terraform Provisioning:** Automate Cloud Run, Cloud Storage, IAM Invoker bindings, and BigQuery object table setup via `deployment/terraform/`.
+
+> [!IMPORTANT]
+> These are potential improvements, not claims that the features are already fully implemented.
+
+---
+
+## Resources
+
+
+
+---
+
+## Disclaimer
+
+**Agentic Pitch Generator** is a learning and demonstration project associated with Google Cloud training.
+
+The project utilizes third-party technologies and services, including Google Cloud Run, Vertex AI, Gemini, BigQuery, Cloud Storage, and Python packages. The availability, functionality, pricing, and policies of external cloud services are subject to their respective providers' terms.
+
+Access to Qwiklabs / Google Cloud lab environments and temporary GCP projects expires after completion or quota exhaustion. A completed lab does not imply permanent public availability of the deployed Cloud Run service.
+
+This repository is intended for educational and demonstration purposes. Do not commit API keys, access tokens, service-account credentials, `.env` files, or private configuration files to source control.
+
+---
+
+## Contributing
+
+Contributions are welcome! If you would like to improve **Agentic Pitch Generator**, fix a bug, add tests, or improve the documentation, please review the following guidelines:
+
+- [Contributing Guide](./CONTRIBUTING.md)
+- [Code of Conduct](./CODE_OF_CONDUCT.md)
+- [Security Policy](./SECURITY.md)
+
+Please ensure that contributions are focused, documented, and tested where appropriate. Never include secrets or private configuration in issues, commits, or Pull Requests.
+
+---
+
+## License
+
+This project is licensed under the **Apache License 2.0**.
+
+See the [LICENSE](./LICENSE) file for details.
+
+---
+
+## Author
+
+[**Sahil Sharma**](https://github.com/sahil-me)
+
+Thank you for exploring **Agentic Pitch Generator**! 
+
+If you find the project useful, consider giving the repository a ⭐ to show your support.
