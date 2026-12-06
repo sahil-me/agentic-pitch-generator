@@ -203,6 +203,37 @@ This section showcases **Agentic Pitch Generator** in action, including Cloud Sh
 <img width="1366" height="768" alt="Cloud Shell Terminal — Visual Director Playground - 2" src="https://github.com/user-attachments/assets/1b321d31-3099-4d8e-a46f-d537417c1d88" />
 <img width="1366" height="768" alt="Cloud Shell Terminal — Visual Director Playground - 3" src="https://github.com/user-attachments/assets/7a9fb2f8-4eb4-4cc0-b2e2-da424dba168d" />
 
+### Project Source Code
+
+<img width="1366" height="768" alt="Project Source Code - 1" src="https://github.com/user-attachments/assets/47fe7d97-0101-45aa-a205-5e2118d759a3" />
+<img width="1366" height="768" alt="Project Source Code - 2" src="https://github.com/user-attachments/assets/fa0b1bc8-d5ef-41b3-8d0a-ab1dae475500" />
+<img width="1366" height="768" alt="Project Source Code - 3" src="https://github.com/user-attachments/assets/ed96675b-3f52-466d-8150-d950d6b77ee0" />
+<img width="1366" height="768" alt="Project Source Code - 4" src="https://github.com/user-attachments/assets/332930dd-8378-4482-a5b2-f3ea1274f761" />
+
+### A2A Pitch Workflow & Execution Traces
+
+**Human-in-the-loop concept — Approved**
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 1" src="https://github.com/user-attachments/assets/5e736cd3-fdd6-4ac6-9d83-076f28303621" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 2" src="https://github.com/user-attachments/assets/1680794d-e11d-43bf-8ff4-5cbd090e451c" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 3" src="https://github.com/user-attachments/assets/baaa2d07-c8b0-4e39-b4b7-d2c5b8b4364b" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 4" src="https://github.com/user-attachments/assets/43440d4d-0039-4503-aefb-fd3b24d74f25" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 5" src="https://github.com/user-attachments/assets/16813be4-60ab-4213-a7bd-3ff4486465d3" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 6" src="https://github.com/user-attachments/assets/c5f44b4c-a6e5-4e85-962e-3deaa75d557f" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 7" src="https://github.com/user-attachments/assets/ba13d570-7a33-4476-a9ab-69f4829ed169" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 8" src="https://github.com/user-attachments/assets/6ff18162-f526-44d4-8cb9-69b162c0bfcc" />
+
+**Human-in-the-loop concept — Denied**
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 9" src="https://github.com/user-attachments/assets/7f457513-1302-44ac-839e-4eeb0dc73c32" />
+<img width="1366" height="816" alt="A2A Pitch Workflow and Execution Traces - 10" src="https://github.com/user-attachments/assets/52082d47-767e-433a-923c-dce22b025a64" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 11" src="https://github.com/user-attachments/assets/af8a9045-a047-4b25-bb8f-6f95d0485d50" />
+<img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 12" src="https://github.com/user-attachments/assets/c55a804c-6930-401a-bea6-1dc5745cdde0" />
+
+### Cloud Shell CLI Execution
+
+<img width="1366" height="768" alt="Cloud Shell CLI Execution - 1" src="https://github.com/user-attachments/assets/ba5429ac-bc8d-4224-beeb-f9d00b02ae6f" />
+<img width="1366" height="768" alt="Cloud Shell CLI Execution - 2" src="https://github.com/user-attachments/assets/a31a4bee-35c0-4ec5-960c-1bffb2dedd8d" />
+<img width="1366" height="768" alt="Cloud Shell CLI Execution - 3" src="https://github.com/user-attachments/assets/89850c36-27b5-4e16-b195-70e1fdb36a4c" />
+
 
 ---
 
