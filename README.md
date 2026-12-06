@@ -1,6 +1,6 @@
 # 🤖 Agentic Pitch Generator 🚀
 
-https://github.com/user-attachments/assets/45c24a85-5bf2-4f6f-8fcc-eef889f56963
+https://github.com/user-attachments/assets/966b27a2-a32f-4579-901f-1c6c213544a1
 
 > 🎥 Watch **Agentic Pitch Generator** in action! 🚀
 
