@@ -165,6 +165,26 @@ agentic-pitch-generator/                                  # Repository root dire
 
 This section showcases **Agentic Pitch Generator** in action, including Cloud Shell setup, Cloud Run A2A deployment, Pitch Generator & Visual Director execution, generated key visuals, and BigQuery `AI.SCORE` evaluation.
 
+### Google Cloud Console Dashboard
+
+<img width="1366" height="768" alt="Google Cloud Console Dashboard" src="https://github.com/user-attachments/assets/61e03f23-026a-4c7e-8032-f513fcafe890" />
+
+### ADK Web UI — Pitch Generator
+
+<img width="1366" height="768" alt="ADK Web UI — Pitch Generator" src="https://github.com/user-attachments/assets/2b6fbab5-ae94-4918-92b0-8de0f0f4972b" />
+
+### Pitch Generator Workflow & Traces
+
+<img width="1366" height="768" alt="Pitch Generator Workflow and Traces - 1" src="https://github.com/user-attachments/assets/a9df2225-677c-4c1f-babf-adce6cf74eef" />
+<img width="1366" height="814" alt="Pitch Generator Workflow and Traces - 2" src="https://github.com/user-attachments/assets/7d83bd3e-a657-4792-94af-f5d1671ad1ba" />
+<img width="1366" height="768" alt="Pitch Generator Workflow and Traces - 3" src="https://github.com/user-attachments/assets/6ee6da69-9f7a-4215-810c-966260514fbd" />
+<img width="1366" height="768" alt="Pitch Generator Workflow and Traces - 4" src="https://github.com/user-attachments/assets/1ce3d699-260d-4472-9109-37663d7d5ff7" />
+
+### Cloud Shell Terminal — Pitch Generator Playground
+
+<img width="1366" height="768" alt="Cloud Shell Terminal — Pitch Generator Playground - 1" src="https://github.com/user-attachments/assets/881ad628-66a5-435e-9133-fafcd10ca1f3" />
+<img width="1366" height="768" alt="Cloud Shell Terminal — Pitch Generator Playground - 2" src="https://github.com/user-attachments/assets/be5cefff-bc24-4240-b0fa-37102252d417" />
+<img width="1366" height="768" alt="Cloud Shell Terminal — Pitch Generator Playground - 3" src="https://github.com/user-attachments/assets/24eed040-dd3c-4d7e-8880-20a8bccd1ce5" />
 
 
 ---
