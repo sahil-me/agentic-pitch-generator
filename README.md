@@ -228,14 +228,14 @@ This section showcases **Agentic Pitch Generator** in action, including Cloud Sh
 <img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 11" src="https://github.com/user-attachments/assets/af8a9045-a047-4b25-bb8f-6f95d0485d50" />
 <img width="1366" height="768" alt="A2A Pitch Workflow and Execution Traces - 12" src="https://github.com/user-attachments/assets/c55a804c-6930-401a-bea6-1dc5745cdde0" />
 
-### Cloud Shell CLI Execution
+### Cloud Shell — Execution
 
-<img width="1366" height="768" alt="Cloud Shell CLI Execution - 1" src="https://github.com/user-attachments/assets/ba5429ac-bc8d-4224-beeb-f9d00b02ae6f" />
-<img width="1366" height="768" alt="Cloud Shell CLI Execution - 2" src="https://github.com/user-attachments/assets/a31a4bee-35c0-4ec5-960c-1bffb2dedd8d" />
-<img width="1366" height="768" alt="Cloud Shell CLI Execution - 3" src="https://github.com/user-attachments/assets/89850c36-27b5-4e16-b195-70e1fdb36a4c" />
-<img width="1366" height="768" alt="Cloud Shell CLI Execution - 4" src="https://github.com/user-attachments/assets/4efe12f2-4f24-4dae-a9a3-36cc93811dd6" />
+<img width="1366" height="768" alt="Cloud Shell Execution - 1" src="https://github.com/user-attachments/assets/ba5429ac-bc8d-4224-beeb-f9d00b02ae6f" />
+<img width="1366" height="768" alt="Cloud Shell Execution - 2" src="https://github.com/user-attachments/assets/a31a4bee-35c0-4ec5-960c-1bffb2dedd8d" />
+<img width="1366" height="768" alt="Cloud Shell Execution - 3" src="https://github.com/user-attachments/assets/89850c36-27b5-4e16-b195-70e1fdb36a4c" />
+<img width="1366" height="768" alt="Cloud Shell Execution - 4" src="https://github.com/user-attachments/assets/4efe12f2-4f24-4dae-a9a3-36cc93811dd6" />
 
-### Cloud Storage Key Visual Artifacts
+### Cloud Storage — Key Visual Artifacts
 
 <img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 1" src="https://github.com/user-attachments/assets/f134a5b2-8f5f-4ce8-9a4a-7fc4688491ce" />
 <img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 2" src="https://github.com/user-attachments/assets/c384410d-d8dc-4905-ab7d-2b93d13df637" />
