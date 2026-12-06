@@ -233,6 +233,16 @@ This section showcases **Agentic Pitch Generator** in action, including Cloud Sh
 <img width="1366" height="768" alt="Cloud Shell CLI Execution - 1" src="https://github.com/user-attachments/assets/ba5429ac-bc8d-4224-beeb-f9d00b02ae6f" />
 <img width="1366" height="768" alt="Cloud Shell CLI Execution - 2" src="https://github.com/user-attachments/assets/a31a4bee-35c0-4ec5-960c-1bffb2dedd8d" />
 <img width="1366" height="768" alt="Cloud Shell CLI Execution - 3" src="https://github.com/user-attachments/assets/89850c36-27b5-4e16-b195-70e1fdb36a4c" />
+<img width="1366" height="768" alt="Cloud Shell CLI Execution - 4" src="https://github.com/user-attachments/assets/4efe12f2-4f24-4dae-a9a3-36cc93811dd6" />
+
+### Cloud Storage Key Visual Artifacts
+
+<img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 1" src="https://github.com/user-attachments/assets/f134a5b2-8f5f-4ce8-9a4a-7fc4688491ce" />
+<img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 2" src="https://github.com/user-attachments/assets/c384410d-d8dc-4905-ab7d-2b93d13df637" />
+<img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 3" src="https://github.com/user-attachments/assets/8f2006dd-96ea-4c0a-8f3e-82c19662d175" />
+<img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 4" src="https://github.com/user-attachments/assets/06d9a577-2d34-4393-a546-c56f7d1b5df0" />
+<img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 5" src="https://github.com/user-attachments/assets/f38e4ebb-7abd-40c2-832e-07aff98bf88e" />
+
 
 
 ---
