@@ -243,7 +243,30 @@ This section showcases **Agentic Pitch Generator** in action, including Cloud Sh
 <img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 4" src="https://github.com/user-attachments/assets/06d9a577-2d34-4393-a546-c56f7d1b5df0" />
 <img width="1366" height="768" alt="Cloud Storage Key Visual Artifacts - 5" src="https://github.com/user-attachments/assets/f38e4ebb-7abd-40c2-832e-07aff98bf88e" />
 
+### BigQuery — Execution
 
+<img width="1366" height="768" alt="BigQuery — 1" src="https://github.com/user-attachments/assets/ddbfc59b-d8e4-445d-98ab-e402f6aa2982" />
+<img width="1366" height="768" alt="BigQuery — 2" src="https://github.com/user-attachments/assets/e1515cd7-703c-4733-bcdd-095b9cdb56a1" />
+<img width="1366" height="768" alt="BigQuery — 3" src="https://github.com/user-attachments/assets/01718271-7115-41c2-b40b-f73e44054a00" />
+<img width="1366" height="768" alt="BigQuery — 4" src="https://github.com/user-attachments/assets/d71380d3-7237-493b-8c7b-fe5d159cae78" />
+<img width="1366" height="768" alt="BigQuery — 5" src="https://github.com/user-attachments/assets/20b50f4f-fe8c-4464-8fe8-aa780d9ef5ae" />
+<img width="1366" height="768" alt="BigQuery — 6" src="https://github.com/user-attachments/assets/171d19b4-f625-40e0-9477-b69738d54465" />
+<img width="1366" height="768" alt="BigQuery — 7" src="https://github.com/user-attachments/assets/5b4b1cd6-78c1-462c-9841-a9bd03d2c1e4" />
+<img width="1366" height="768" alt="BigQuery — 8" src="https://github.com/user-attachments/assets/b7da6b44-da9e-4154-ab34-b53e79850713" />
+
+### Cloud Run — Service Details & Observability
+
+<img width="1366" height="813" alt="Cloud Run — 1" src="https://github.com/user-attachments/assets/cac7b12a-4d3a-4629-a35f-abfeb026a65a" />
+<img width="1366" height="768" alt="Cloud Run — 2" src="https://github.com/user-attachments/assets/ff6fdfb6-ddbb-4742-b602-1211d2c7b402" />
+<img width="1366" height="768" alt="Cloud Run — 3" src="https://github.com/user-attachments/assets/20db0476-bae7-4e2c-ad20-e0dd3f3c1797" />
+<img width="1366" height="768" alt="Cloud Run — 4" src="https://github.com/user-attachments/assets/0356ea0b-7839-4461-ac4f-9927128359b0" />
+<img width="1366" height="768" alt="Cloud Run — 5" src="https://github.com/user-attachments/assets/382abe65-6064-496a-80dc-1402f4f3bdee" />
+<img width="1366" height="768" alt="Cloud Run — 6" src="https://github.com/user-attachments/assets/bab2982e-14db-4506-9f8b-33f300bf8e51" />
+<img width="1366" height="768" alt="Cloud Run — 7" src="https://github.com/user-attachments/assets/6e88f664-a5f8-441c-b5a6-242bc24de024" />
+
+### Logs Explorer
+
+<img width="1366" height="768" alt="Logs Explorer" src="https://github.com/user-attachments/assets/6b044eb5-4353-4a8e-817d-b813589eec66" />
 
 ---
 
